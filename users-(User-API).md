@@ -1,5 +1,3 @@
-# User API
-
 The user API contains utilities for working with user pages.
 
 ### User Object
