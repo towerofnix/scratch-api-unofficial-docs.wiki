@@ -1,1 +1,1 @@
-<p align="center"><a href="https://github.com/liam4/scratch-api-unofficial-docs/wiki">Home</a> <sup>_</sup> <a href="https://github.com/liam4/scratch-api-unofficial-docs/wiki/Upcoming-Features">Upcoming API Features</a></p>
+<p align="center"><a href="https://github.com/liam4/scratch-api-unofficial-docs/wiki">Home</a> <sup>_</sup> <a href="https://github.com/liam4/scratch-api-unofficial-docs/wiki/Upcoming-Features">Upcoming API features</a> <sup>_</sup> <a href="https://github.com/liam4/scratch-api-unofficial-docs/issues">Things to work on</a></p>
